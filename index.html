@@ -29,7 +29,7 @@
     <link rel="stylesheet" crossorigin href="/static/fonts-BYbeZTBM.css">
     <link rel="stylesheet" crossorigin href="/static/home-B0u1kQiw.css">
     <link rel="stylesheet" href="/assets/competencias/mapa-competencias.css">
-  </head>
+  <link rel="stylesheet" href="/assets/redesign.css"><script defer src="/assets/redesign.js"></script></head>
   <body class="pagina-home">
 
 <a class="skip-link" href="#linha">Pular para o conteúdo</a>
@@ -39,7 +39,7 @@
     <a class="nav-marca" href="#topo" aria-label="Gustavo Santos, início">
       <img src="/assets/brand/gustavo_wordmark_dark.svg" alt="" width="150" height="17">
     </a>
-    <ul class="nav-links" role="list">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button><ul id="nav-links" class="nav-links" role="list">
       <li><a href="#virada">A virada</a></li>
       <li><a href="#trajetoria">Trajetória</a></li>
       <li><a href="#hoje">Hoje</a></li>
@@ -78,7 +78,6 @@
   </div>
 </header>
 <main id="conteudo-principal">
-  
 <section class="band band--ivory" id="linha" aria-labelledby="linha-t">
   <div class="wrap">
     <p class="eyebrow">A linha que liga tudo</p>
@@ -90,7 +89,44 @@
     </ul>
   </div>
 </section>
-  
+<section class="band band--dark" id="hoje" aria-labelledby="hoje-t">
+  <div class="wrap">
+    <p class="eyebrow">Hoje</p>
+    <h2 class="display" id="hoje-t">O que eu faço hoje, pela GSA.</h2>
+    <div class="frentes">
+      <article><h3>Estratégia e governança de dados</h3><p>Diagnóstico de processos, requisitos, KPIs e regras da informação.</p></article><article><h3>BI e indicadores</h3><p>Dashboards executivos, ETL e modelagem com Power BI, DAX, Power Query e SQL.</p></article><article><h3>CRM e inteligência comercial</h3><p>Estruturação de funis de vendas, organização de contatos e leads, indicadores comerciais e desenvolvimento de plataformas digitais com automação em etapas de implantação.</p></article><article><h3>Ciência de dados e IA aplicada</h3><p>Machine Learning, modelos hedônicos, RAG e agentes de IA ligados ao contexto da empresa.</p></article><article><h3>Engenharia e planejamento</h3><p>Obras, cronogramas, medições e controle físico-financeiro, com o dado de campo organizado.</p></article>
+    </div>
+    <h3 class="sub">Clientes</h3>
+    <ul class="clientes" role="list">
+      <li><strong>Grupo BMG</strong><span>Projetos de dashboards, ETL, automação e indicadores desde 2023, incluindo painéis de Business Intelligence para o Coimbra SAF no contexto do trabalho com o Grupo BMG.</span></li><li><strong>Patrimar</strong><span>Precificação de imóveis levada da planilha para banco de dados, com modelos hedônicos e Machine Learning.</span></li><li><strong>Grupo Maurício Toledo</strong><span>Planejamento, fiscalização e medições para mineração, pedreiras e fazendas, desde 2025.</span></li><li><strong>Z3</strong><span>Estruturação da operação comercial e desenvolvimento de plataforma digital de CRM para eletrofitness: contatos, leads, funil de vendas e indicadores; automações em planejamento.</span></li>
+    </ul>
+    <a class="btn btn--secondary btn--inline" href="https://culturadatadriven.com/gsa" target="_blank" rel="noopener noreferrer" data-umami-event="hoje_gsa"><span>Conhecer a GSA</span><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5.5L15.5 12 9 18.5"/></svg></a>
+  </div>
+</section>
+<section class="band band--dark band--sem-topo" id="projetos" aria-labelledby="projetos-t">
+  <div class="wrap">
+    <p class="eyebrow">Projetos</p>
+    <h2 class="display" id="projetos-t">Onde a teoria vira prova.</h2>
+    <div class="projetos">
+      <article class="projeto"><p class="proj-tag">Z3 Electro Fitness · em desenvolvimento</p><h3>CRM e inteligência comercial</h3><p>Estruturação da operação comercial e desenvolvimento de plataforma CRM: organização de clientes e leads, funil de vendas, acompanhamento de oportunidades e indicadores. Integrações e automações de IA em planejamento.</p></article><article class="projeto"><p class="proj-tag">Vale Desenvolver 2026</p><h3>Projeto SINAL</h3><p>Mais de 37 milhões de eventos de telemetria e 76 variáveis para priorizar caminhões com risco de falha, com avaliação temporal do modelo.</p></article><article class="projeto"><p class="proj-tag">Patrimar · em andamento</p><h3>Precificação inteligente</h3><p>Das planilhas de formação de preço para uma plataforma com banco de dados, governança dos ajustes manuais e modelos hedônicos.</p></article><a class="projeto" href="https://alugaroucomprar.netlify.app" target="_blank" rel="noopener noreferrer" data-umami-event="projeto_simulador"><p class="proj-tag">Ferramenta aberta</p><h3>Simulador Data-Driven de Mobilidade</h3><p>Comprar, financiar, assinar ou alugar um carro, comparados pelo custo mensal real.</p><span class="proj-link">Abrir <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5.5L15.5 12 9 18.5"/></svg></span></a><a class="projeto" href="https://culturadatadriven.com/pesquisa" target="_blank" rel="noopener noreferrer" data-umami-event="projeto_pesquisa"><p class="proj-tag">Pesquisa em andamento</p><h3>Do Feeling à Evidência</h3><p>Como pequenos e médios empresários tomam decisões hoje, e se uma mentoria de Cultura Data-Driven faz sentido para eles.</p><span class="proj-link">Abrir <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5.5L15.5 12 9 18.5"/></svg></span></a><article class="projeto"><p class="proj-tag">Em construção</p><h3>Decisões de Vida Data-Driven</h3><p>A mesma lógica aplicada a decisões pessoais, sem transformar a vida em planilha.</p></article>
+    </div>
+  </div>
+</section>
+<section class="band band--ivory competencias-bloco" id="competencias" aria-labelledby="competencias-t">
+  <div class="wrap">
+    <p class="eyebrow">Mapa de competências · 2026</p>
+    <h2 class="display" id="competencias-t">O que minhas qualificações realmente conectam?</h2>
+    <p class="lead">Planejamento, BI, estatística, comunicação e inteligência artificial não são cinco trajetórias isoladas. Meu trabalho é identificar as interfaces entre elas e transformar conhecimento em decisões.</p>
+    <figure class="competencias-figura">
+      <a href="/competencias/" aria-label="Abrir meu mapa de competências e a análise profissional"><img src="/assets/competencias/mapa-competencias-gustavo.svg" width="1536" height="1024" loading="lazy" decoding="async" alt="Radar de competências: Planejamento 5, Gestão de interfaces 5, Negócio 4,5, Comunicação 4,5, BI 5, Integração 4, Estatística 4, IA aplicada 3,5. Aderência por carreira apresentada ao lado."></a>
+      <figcaption>Autoavaliação qualitativa de 1 a 5. Não é teste padronizado nem certificação. Abra a análise para consultar as evidências e limitações de cada eixo.</figcaption>
+    </figure>
+    <div class="competencias-acoes">
+      <a class="competencias-link" href="/competencias/" data-umami-event="competencias_abrir">Explorar mapa e evidências</a>
+      <a class="competencias-link competencias-link--outline" href="/curriculo/">Conferir currículo</a>
+    </div>
+  </div>
+</section>
 <section class="band band--dark" id="virada" aria-labelledby="virada-t">
   <div class="wrap">
     <p class="eyebrow">A virada</p>
@@ -118,7 +154,15 @@
     <p class="fecho">A ferramenta mudou pouco. O ponto de partida mudou tudo.</p>
   </div>
 </section>
-  
+<section class="band band--ivory" id="metodo" aria-labelledby="metodo-t">
+  <div class="wrap">
+    <p class="eyebrow">Como eu trabalho</p>
+    <h2 class="display" id="metodo-t">Primeiro a decisão. Depois a ferramenta.</h2>
+    <ol class="passos" role="list">
+      <li><span class="passo-num">01</span><h3>Entender a operação</h3><p>Como o trabalho acontece de verdade, onde a informação se perde e quais são os gargalos.</p></li><li><span class="passo-num">02</span><h3>Organizar o dado</h3><p>Integrar as fontes, dar regra e dono ao dado e montar uma base que aguenta crescer.</p></li><li><span class="passo-num">03</span><h3>Escolher o indicador certo</h3><p>Poucos indicadores, ligados a decisões reais, com meta e responsável.</p></li><li><span class="passo-num">04</span><h3>Aplicar a tecnologia</h3><p>Dashboard, automação, modelo estatístico, Machine Learning ou agente de IA. Só depois dos três primeiros passos.</p></li>
+    </ol>
+  </div>
+</section>
 <section class="band band--dark band--linha" id="trajetoria" aria-labelledby="trajetoria-t">
   <div class="wrap">
     <p class="eyebrow">Trajetória</p>
@@ -467,58 +511,7 @@
     <p class="tl-atualizado">Linha do tempo gerada da Base Mestre de Carreira em 27/10/2026.</p>
   </div>
 </section>
-  
-<section class="band band--ivory" id="metodo" aria-labelledby="metodo-t">
-  <div class="wrap">
-    <p class="eyebrow">Como eu trabalho</p>
-    <h2 class="display" id="metodo-t">Primeiro a decisão. Depois a ferramenta.</h2>
-    <ol class="passos" role="list">
-      <li><span class="passo-num">01</span><h3>Entender a operação</h3><p>Como o trabalho acontece de verdade, onde a informação se perde e quais são os gargalos.</p></li><li><span class="passo-num">02</span><h3>Organizar o dado</h3><p>Integrar as fontes, dar regra e dono ao dado e montar uma base que aguenta crescer.</p></li><li><span class="passo-num">03</span><h3>Escolher o indicador certo</h3><p>Poucos indicadores, ligados a decisões reais, com meta e responsável.</p></li><li><span class="passo-num">04</span><h3>Aplicar a tecnologia</h3><p>Dashboard, automação, modelo estatístico, Machine Learning ou agente de IA. Só depois dos três primeiros passos.</p></li>
-    </ol>
-  </div>
-</section>
-  
-<section class="band band--dark" id="hoje" aria-labelledby="hoje-t">
-  <div class="wrap">
-    <p class="eyebrow">Hoje</p>
-    <h2 class="display" id="hoje-t">O que eu faço hoje, pela GSA.</h2>
-    <div class="frentes">
-      <article><h3>Estratégia e governança de dados</h3><p>Diagnóstico de processos, requisitos, KPIs e regras da informação.</p></article><article><h3>BI e indicadores</h3><p>Dashboards executivos, ETL e modelagem com Power BI, DAX, Power Query e SQL.</p></article><article><h3>CRM e inteligência comercial</h3><p>Estruturação de funis de vendas, organização de contatos e leads, indicadores comerciais e desenvolvimento de plataformas digitais com automação em etapas de implantação.</p></article><article><h3>Ciência de dados e IA aplicada</h3><p>Machine Learning, modelos hedônicos, RAG e agentes de IA ligados ao contexto da empresa.</p></article><article><h3>Engenharia e planejamento</h3><p>Obras, cronogramas, medições e controle físico-financeiro, com o dado de campo organizado.</p></article>
-    </div>
-    <h3 class="sub">Clientes</h3>
-    <ul class="clientes" role="list">
-      <li><strong>Grupo BMG</strong><span>Projetos de dashboards, ETL, automação e indicadores desde 2023, incluindo painéis de Business Intelligence para o Coimbra SAF no contexto do trabalho com o Grupo BMG.</span></li><li><strong>Patrimar</strong><span>Precificação de imóveis levada da planilha para banco de dados, com modelos hedônicos e Machine Learning.</span></li><li><strong>Grupo Maurício Toledo</strong><span>Planejamento, fiscalização e medições para mineração, pedreiras e fazendas, desde 2025.</span></li><li><strong>Z3</strong><span>Estruturação da operação comercial e desenvolvimento de plataforma digital de CRM para eletrofitness: contatos, leads, funil de vendas e indicadores; automações em planejamento.</span></li>
-    </ul>
-    <a class="btn btn--secondary btn--inline" href="https://culturadatadriven.com/gsa" target="_blank" rel="noopener noreferrer" data-umami-event="hoje_gsa"><span>Conhecer a GSA</span><svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5.5L15.5 12 9 18.5"/></svg></a>
-  </div>
-</section>
-  
-<section class="band band--dark band--sem-topo" id="projetos" aria-labelledby="projetos-t">
-  <div class="wrap">
-    <p class="eyebrow">Projetos</p>
-    <h2 class="display" id="projetos-t">Onde a teoria vira prova.</h2>
-    <div class="projetos">
-      <article class="projeto"><p class="proj-tag">Z3 Electro Fitness · em desenvolvimento</p><h3>CRM e inteligência comercial</h3><p>Estruturação da operação comercial e desenvolvimento de plataforma CRM: organização de clientes e leads, funil de vendas, acompanhamento de oportunidades e indicadores. Integrações e automações de IA em planejamento.</p></article><article class="projeto"><p class="proj-tag">Vale Desenvolver 2026</p><h3>Projeto SINAL</h3><p>Mais de 37 milhões de eventos de telemetria e 76 variáveis para priorizar caminhões com risco de falha, com avaliação temporal do modelo.</p></article><article class="projeto"><p class="proj-tag">Patrimar · em andamento</p><h3>Precificação inteligente</h3><p>Das planilhas de formação de preço para uma plataforma com banco de dados, governança dos ajustes manuais e modelos hedônicos.</p></article><a class="projeto" href="https://alugaroucomprar.netlify.app" target="_blank" rel="noopener noreferrer" data-umami-event="projeto_simulador"><p class="proj-tag">Ferramenta aberta</p><h3>Simulador Data-Driven de Mobilidade</h3><p>Comprar, financiar, assinar ou alugar um carro, comparados pelo custo mensal real.</p><span class="proj-link">Abrir <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5.5L15.5 12 9 18.5"/></svg></span></a><a class="projeto" href="https://culturadatadriven.com/pesquisa" target="_blank" rel="noopener noreferrer" data-umami-event="projeto_pesquisa"><p class="proj-tag">Pesquisa em andamento</p><h3>Do Feeling à Evidência</h3><p>Como pequenos e médios empresários tomam decisões hoje, e se uma mentoria de Cultura Data-Driven faz sentido para eles.</p><span class="proj-link">Abrir <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5.5L15.5 12 9 18.5"/></svg></span></a><article class="projeto"><p class="proj-tag">Em construção</p><h3>Decisões de Vida Data-Driven</h3><p>A mesma lógica aplicada a decisões pessoais, sem transformar a vida em planilha.</p></article>
-    </div>
-  </div>
-</section>
-  
-<section class="band band--ivory competencias-bloco" id="competencias" aria-labelledby="competencias-t">
-  <div class="wrap">
-    <p class="eyebrow">Mapa de competências · 2026</p>
-    <h2 class="display" id="competencias-t">O que minhas qualificações realmente conectam?</h2>
-    <p class="lead">Planejamento, BI, estatística, comunicação e inteligência artificial não são cinco trajetórias isoladas. Meu trabalho é identificar as interfaces entre elas e transformar conhecimento em decisões.</p>
-    <figure class="competencias-figura">
-      <a href="/competencias/" aria-label="Abrir meu mapa de competências e a análise profissional"><img src="/assets/competencias/mapa-competencias-gustavo.svg" width="1536" height="1024" loading="lazy" decoding="async" alt="Radar de competências: Planejamento 5, Gestão de interfaces 5, Negócio 4,5, Comunicação 4,5, BI 5, Integração 4, Estatística 4, IA aplicada 3,5. Aderência por carreira apresentada ao lado."></a>
-      <figcaption>Autoavaliação qualitativa de 1 a 5. Não é teste padronizado nem certificação. Abra a análise para consultar as evidências e limitações de cada eixo.</figcaption>
-    </figure>
-    <div class="competencias-acoes">
-      <a class="competencias-link" href="/competencias/" data-umami-event="competencias_abrir">Explorar mapa e evidências</a>
-      <a class="competencias-link competencias-link--outline" href="/curriculo/">Conferir currículo</a>
-    </div>
-  </div>
-</section>
-  <section class="band band--ivory" id="conteudo" aria-labelledby="conteudo-t">
+<section class="band band--ivory" id="conteudo" aria-labelledby="conteudo-t">
   <div class="wrap">
     <p class="eyebrow">O que eu escrevo</p>
     <h2 class="display" id="conteudo-t">Ideias sobre dados, decisão e gestão.</h2>
@@ -532,7 +525,6 @@
     </div>
   </div>
 </section>
-  
 <section class="band band--ivory band--sem-topo" id="ecossistema" aria-labelledby="eco-t">
   <div class="wrap">
     <p class="eyebrow" id="eco-t">Três marcas, uma forma de pensar</p>
@@ -541,7 +533,6 @@
     </div>
   </div>
 </section>
-  
 <section class="band band--dark" id="contato" aria-labelledby="contato-t">
   <div class="wrap wrap--estreito">
     <p class="eyebrow">Contato</p>
@@ -570,6 +561,6 @@
 <footer class="footer">
   <span class="rule rule--small" aria-hidden="true"></span>
   <p>Gustavo Santos · 2026 · <a href="/curriculo/">Currículo</a> · <a href="/mercado/">Mercado</a> · <a href="https://culturadatadriven.com" target="_blank" rel="noopener noreferrer">Cultura Data-Driven</a></p>
-</footer>
+</footer>
   </body>
 </html>
