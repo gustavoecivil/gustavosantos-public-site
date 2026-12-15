@@ -6,6 +6,10 @@ Consultor em Dados, Business Intelligence, CRM, Analytics e Inteligência Artifi
 
 Desenvolvo diagnósticos de negócio, integração e modelagem de dados, dashboards e automações. No contexto dos projetos junto ao Grupo BMG, desenvolvi painéis de BI para o Coimbra SAF. Atualmente participo da estruturação comercial e do desenvolvimento de uma plataforma própria de CRM para uma empresa de eletrofitness, envolvendo gestão de contatos e leads, funil de vendas e indicadores; automações e integrações com IA em planejamento. Trabalho com Power BI, DAX, Power Query, SQL, Python, ETL e governança de dados, com foco em decisões e resultados mensuráveis.
 
+## GSA Engenharia
+Projetos de engenharia civil, planejamento físico-financeiro, medições, acompanhamento de licenças e outorgas, relatórios de qualidade da água, apoio a planos municipais de saneamento, drenagem, apoio documental a CAR e CRA e automação residencial. Os painéis interativos usam exemplos fictícios.
+- Serviços e contato pelo site pessoal de Gustavo Santos — https://gustavosantos.net.br/engenharia/
+
 ## Contato e perfis
 - Site: https://www.gustavosantos.net.br
 - Currículo sempre atualizado: https://www.gustavosantos.net.br/curriculo/

@@ -1,0 +1,9 @@
+.pagina-home .nav-links [data-umami-event="nav_engenharia"]{color:#E0BE8D}
+.pagina-home .frentes article.gsa-engenharia{grid-column:1/-1;display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,6vw,90px);align-items:center;padding:44px 0}
+.pagina-home .frentes .gsa-engenharia h3,.pagina-home .frentes .gsa-engenharia p{margin:0}
+.pagina-home .gsa-engenharia h3 img{display:block;height:auto;width:min(100%,425px)}
+.pagina-home .gsa-engenharia a{display:inline-flex;align-items:center;gap:12px;min-height:44px;color:#E0BE8D;font-weight:600;text-decoration:underline;text-underline-offset:5px;text-decoration-color:#B88B4F;margin-top:10px}
+.pagina-home .gsa-engenharia a:hover{color:#F7F5EE}
+.pagina-home .gsa-engenharia a:focus-visible{outline:2px solid #B88B4F;outline-offset:5px}
+@media(max-width:870px){.pagina-home .frentes article.gsa-engenharia{grid-template-columns:minmax(0,1fr);gap:18px;padding:32px 0}.pagina-home .gsa-engenharia h3 img{width:min(100%,375px)}}
+@media(min-width:1151px) and (max-width:1250px){.pagina-home .nav-inner,.pagina-home .nav-links{gap:14px}}
