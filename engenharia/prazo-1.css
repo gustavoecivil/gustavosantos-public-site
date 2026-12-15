@@ -1,0 +1,37 @@
+.headline strong{color:var(--ivory);font-weight:620}
+.headline .acessos{display:flex;align-items:center;flex-wrap:wrap;gap:12px 26px}
+.headline .textlink:hover{color:#e0be8d}
+.prazo{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:center;padding-block:clamp(64px,6.75vw,92px);border-bottom:1px solid #c4bfb5}
+.caso{grid-column:1/6}
+.troca{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:4px 0 2px 0;margin-top:9px;border:0;background:transparent;color:#724c21;font-size:16px;font-weight:630;line-height:1.35;text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--gold)}
+.troca:after{content:"→";font-size:19px}
+.troca:hover{color:var(--black)}
+.caso h2{max-width:19ch}
+.caso>p:not(.kicker){margin-top:19px;color:#494942}
+.caso p strong{color:#242421;font-weight:630}
+.conselho{margin-top:26px;padding-left:20px;border-left:3px solid var(--gold)}
+.conselho strong{display:block;letter-spacing:-.018em;font-size:1.11em;line-height:1.28;font-weight:660}
+.conselho p{margin-top:10px;font-size:.96em;color:#484743}
+.historico{grid-column:7/-1;padding:clamp(24px,2.65vw,38px);border:1px solid #ccc8bb;border-radius:10px;background:#fffefa;min-width:0}
+.simulado{color:#655b4a;line-height:1.35;font-weight:580;font-size:13px}
+.historico label{margin-top:17px;line-height:1.25;font-size:clamp(16px,1.35vw,19px);font-weight:560;letter-spacing:-.022em}
+.historico output{font-size:clamp(24px,2.2vw,32px);font-weight:680;letter-spacing:-.035em}
+.historico input[type=range]{accent-color:#905e21;margin:8px 0 0}
+#indicacao,.historico small{color:#605e56;font-size:14px;line-height:1.45}
+.historico figure{border-top:1px solid #d8d4cb;margin-top:20px;padding-top:18px}
+.historico figcaption{font-size:15px;line-height:1.38;font-weight:580}
+#semanas{display:block;width:100%;height:auto;margin:8px 0}
+.colunas rect{fill:#ccc9bd}
+.colunas .atingiu{fill:#9b692a}
+.colunas text{font:540 18px "Inter Variable",Arial,sans-serif;fill:#36352f;text-anchor:middle;font-variant-numeric:tabular-nums}
+#corte{fill:none;stroke:#171713;stroke-width:2;stroke-dasharray:5 4}
+.chave{display:flex;justify-content:center;gap:10px 24px;flex-wrap:wrap;font-size:14px;line-height:1.38;font-weight:510;color:#383630}
+.chave span{display:inline-flex;align-items:center;gap:7px}
+.chave span:before{content:"";width:11px;height:11px;border-radius:2px;display:inline-block;background:#9b692a}
+.chave span+span:before{background:#ccc9bd}
+.historico small{display:block;font-size:13px;margin-top:20px}
+@media(min-width:961px) and (max-width:1150px){.caso{grid-column:1/7;padding-right:20px}.historico{padding:24px}}
+@media(max-width:960px){.prazo{display:flex;flex-direction:column;align-items:stretch;gap:28px;padding-block:52px}.caso h2{max-width:24ch}.historico{width:100%;max-width:620px;margin-inline:auto}.caso .conselho{margin-top:19px}.headline .acessos{gap:10px 18px}}
+@media(max-width:540px){.historico{padding:21px 16px}.caso>p:not(.kicker){margin-top:16px}.chave{font-size:13px;gap:10px 12px}.historico small{margin-top:14px}.historico figcaption{font-size:14px}.caso .kicker{letter-spacing:.08em;font-size:11px!important}.colunas text{font-size:19px}.headline .acessos{gap:8px 18px}}
+@media(max-width:380px){.historico label{font-size:15px}.chave{font-size:12px;gap:8px}.chave span{gap:4px}.historico output{font-size:22px}.historico{padding:18px 12px}}
+@media print{.prazo{break-inside:avoid;padding-block:24px}.historico{-webkit-print-color-adjust:exact;print-color-adjust:exact}.headline strong{color:#222}#indicacao{display:none}}

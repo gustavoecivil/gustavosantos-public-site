@@ -2,24 +2,26 @@
 <html lang="pt-BR"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GSA Engenharia | Gustavo Santos • Engenheiro civil</title>
-<meta name="description" content="Projetos, planejamento físico-financeiro, medições, licenciamento ambiental, outorgas, saneamento, drenagem e automação com Gustavo Santos, em Belo Horizonte.">
+<title>Gustavo Santos | Engenheiro civil e cientista de dados | GSA Engenharia</title>
+<meta name="description" content="Gustavo Santos, engenheiro civil e cientista de dados em Belo Horizonte. Compare prazos, custos e medições em projetos de obras, saneamento e automação.">
 <meta name="author" content="Gustavo Santos">
 <meta name="theme-color" content="#0B0B0B">
 <link rel="canonical" href="https://gustavosantos.net.br/engenharia/">
-<meta property="og:title" content="GSA Engenharia | Gustavo Santos • Engenheiro civil">
-<meta property="og:description" content="Projetos, planejamento físico-financeiro, medições, licenciamento ambiental, outorgas, saneamento, drenagem e automação com Gustavo Santos, em Belo Horizonte.">
+<meta property="og:title" content="Gustavo Santos | Engenheiro civil e cientista de dados | GSA Engenharia">
+<meta property="og:description" content="Gustavo Santos, engenheiro civil e cientista de dados em Belo Horizonte. Compare prazos, custos e medições em projetos de obras, saneamento e automação.">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gustavosantos.net.br/engenharia/">
-<meta property="og:image" content="https://gustavosantos.net.br/engenharia/apresentacao.png">
+<meta property="og:image" content="https://gustavosantos.net.br/engenharia/projetos-dados.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="GSA Engenharia. Planejamento de obras, água e saneamento.">
+<meta property="og:image:alt" content="GSA Engenharia. Engenharia civil e ciência de dados com Gustavo Santos.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/icons/favicon-48.png">
 <link rel="stylesheet" href="/static/fonts-BYbeZTBM.css">
 <link rel="stylesheet" href="./engenharia-1.css">
+<link rel="stylesheet" href="./prazo-1.css">
 <script defer src="./engenharia-1.js"></script>
+<script defer src="./prazo-1.js"></script>
 </head>
 <body id="inicio">
 <a class="skip" href="#principal">Ir para o conteúdo</a>
@@ -31,33 +33,66 @@
 <section class="hero"><div class="wrap intro">
  <div class="headline">
  <img class="brand" src="./gsa-engenharia.svg" width="1830" height="324" alt="GSA Engenharia • Inteligência para Decisão">
- <h1>A medição confere com a obra<span>?</span></h1>
- <p>Eu sou Gustavo Santos, engenheiro civil. Comparo o projeto, o que a equipe executou e o que entrou na cobrança para você decidir o que aprovar.</p>
- <a class="cta" href="https://wa.me/5531991988289?text=Ol%C3%A1%2C%20Gustavo%21%20Vim%20pelo%20seu%20site.%20Gostaria%20de%20conversar%20sobre%20um%20projeto%20de%20engenharia." data-umami-event="engenharia_whatsapp" target="_blank" rel="noopener noreferrer">Falar sobre meu projeto <span aria-hidden="true">↗</span></a>
+ <h1>A obra fica pronta no prazo<span>?</span></h1>
+ <p>Sou Gustavo Santos, <strong>engenheiro civil e cientista de dados</strong>. Cruzo o que vejo no canteiro com o histórico da obra para você negociar prazos, conferir cobranças e planejar a próxima etapa.</p>
+ <div class="acessos"><a class="cta" href="https://wa.me/5531991988289?text=Ol%C3%A1%2C%20Gustavo%21%20Vim%20pelo%20seu%20site.%20Gostaria%20de%20conversar%20sobre%20um%20projeto%20de%20engenharia." data-umami-event="engenharia_whatsapp" target="_blank" rel="noopener noreferrer">Falar sobre meu projeto <span aria-hidden="true">↗</span></a>
+ <a class="textlink" href="#diferencial">Testar um prazo <span aria-hidden="true">↓</span></a></div>
  </div>
- <figure class="sketch"><img width="760" height="626" fetchpriority="high" src="./estrutura.svg" alt="Estrutura em perspectiva com um trecho de piso destacado em dourado."><figcaption>Área em medição</figcaption></figure>
+ <figure class="sketch"><img width="760" height="626" fetchpriority="high" src="./estrutura.svg" alt="Estrutura em perspectiva com um trecho de piso destacado em dourado."><figcaption>Piso em execução</figcaption></figure>
 </div></section>
+<section class="paper" id="diferencial" aria-labelledby="titulo-prazo">
+ <div class="wrap prazo">
+  <div class="caso">
+   <p class="kicker">Engenharia civil e ciência de dados</p>
+   <h2 id="titulo-prazo">Você chamaria a próxima equipe para segunda?</h2>
+   <p>Faltam <strong>300 m² de piso</strong> e restam cinco dias úteis. É exatamente o que a equipe assenta, em média, por semana. Dá para confirmar a data só com essa informação?</p>
+   <p>Como engenheiro, confiro se o material chegou e quais ambientes estão liberados. Como cientista de dados, comparo a meta com a produção da mesma equipe em semanas de cinco dias, com o mesmo tipo de piso.</p>
+   <div class="conselho" aria-live="polite" aria-atomic="true">
+    <strong id="leitura">A equipe atingiu a meta de 300 m² em 4 de 10 semanas.</strong>
+    <p id="decisao">E se um cômodo de 20 m² puder ficar para depois, sem atrapalhar a próxima equipe? Vale testar antes de pagar por uma equipe parada.</p>
+   </div>
+   <button class="troca" id="cenario" type="button" hidden>Testar a entrega de 280 m²</button>
+  </div>
+  <div class="historico">
+   <p class="simulado">Simulação com dados fictícios</p>
+   <label for="meta">Área que falta até sexta <output id="metaOut" for="meta">300 m²</output></label>
+   <input type="range" id="meta" min="240" max="400" step="10" value="300" aria-describedby="indicacao" disabled>
+   <p id="indicacao" hidden>Mude a área para testar o prazo de cinco dias.</p>
+   <figure>
+    <figcaption>Área de piso assentado em cada semana (m²)</figcaption>
+    <svg id="semanas" viewBox="0 0 500 204" role="img" aria-labelledby="grafPrazo descPrazo">
+     <title id="grafPrazo">Produção da equipe em dez semanas comparáveis</title>
+     <desc id="descPrazo">Produção em metros quadrados, da primeira à décima semana, de 280, 310, 260, 370, 290, 300, 270, 290, 350 e 280. A média foi de 300 m².</desc>
+     <g class="colunas"><rect x="9" y="58" width="32" height="112" rx="2" class="abaixo" data-area="280"/><text x="25" y="194">280</text><rect x="59" y="46" width="32" height="124" rx="2" class="atingiu" data-area="310"/><text x="75" y="194">310</text><rect x="109" y="66" width="32" height="104" rx="2" class="abaixo" data-area="260"/><text x="125" y="194">260</text><rect x="159" y="22" width="32" height="148" rx="2" class="atingiu" data-area="370"/><text x="175" y="194">370</text><rect x="209" y="54" width="32" height="116" rx="2" class="abaixo" data-area="290"/><text x="225" y="194">290</text><rect x="259" y="50" width="32" height="120" rx="2" class="atingiu" data-area="300"/><text x="275" y="194">300</text><rect x="309" y="62" width="32" height="108" rx="2" class="abaixo" data-area="270"/><text x="325" y="194">270</text><rect x="359" y="54" width="32" height="116" rx="2" class="abaixo" data-area="290"/><text x="375" y="194">290</text><rect x="409" y="30" width="32" height="140" rx="2" class="atingiu" data-area="350"/><text x="425" y="194">350</text><rect x="459" y="58" width="32" height="112" rx="2" class="abaixo" data-area="280"/><text x="475" y="194">280</text></g>
+     <path id="corte" d="M0 50H500"/>
+    </svg>
+    <div class="chave"><span>Meta atingida</span><span>Abaixo da meta</span></div>
+   </figure>
+   <small>O histórico mostra quantas vezes a equipe alcançou essa produção. O resultado da próxima semana depende das condições da obra.</small>
+  </div>
+ </div>
+</section>
 <section id="servicos" class="paper">
- <div class="wrap sectionGrid"><div class="heading"><p class="kicker">Serviços de engenharia</p><h2>O que você precisa acompanhar?</h2><p>Atendo quem está construindo ou reformando, empresas, produtores rurais e equipes de prefeituras.</p>
+ <div class="wrap sectionGrid"><div class="heading"><p class="kicker">Serviços de engenharia</p><h2>Que decisão você precisa tomar?</h2><p>Atendo quem está construindo ou reformando, empresas, produtores rurais e equipes de prefeituras.</p>
  <a class="textlink" href="#paineis">Experimentar os painéis <span aria-hidden="true">↓</span></a></div>
  <div class="serviceList"><details id="obras" open>
  <summary><span class="ord" aria-hidden="true">01</span><span>Projetos, planejamento e medições</span><span class="fold" aria-hidden="true"></span></summary>
- <div class="answer"><p class="question">Vou iniciar uma obra ou preciso conferir o que a construtora entregou.</p><p>Projetos de engenharia civil e instalações prediais, levantamento de quantitativos, orçamento, cronograma físico-financeiro e conferência de boletins. Com a Curva S, acompanho a evolução por etapa e comparo o executado com o previsto.</p><p><strong>O que você recebe</strong> Memória de cálculo, painel de produção e pagamentos, relatório de desvios e ações para o próximo período.</p>
+ <div class="answer"><p class="question">Vou iniciar uma obra ou preciso conferir o que a construtora entregou.</p><p>Nos projetos de engenharia civil e instalações prediais, comparo alternativas por quantidade de material, custo e prazo. Na obra, cruzo as medições de campo com o contrato e os boletins para apontar o que precisa de revisão antes do pagamento.</p><p><strong>O que você recebe</strong> Orçamento, cronograma físico-financeiro, memória de cálculo e painel com Curva S, produção, pagamentos e desvios por etapa.</p>
  <a class="textlink" href="https://wa.me/5531991988289?text=Ol%C3%A1%2C%20Gustavo%21%20Vim%20pelo%20seu%20site.%20Quero%20conversar%20sobre%20o%20planejamento%20ou%20a%20medi%C3%A7%C3%A3o%20de%20uma%20obra." data-umami-event="engenharia_whatsapp" target="_blank" rel="noopener noreferrer">Conversar sobre a obra <span aria-hidden="true">↗</span></a></div></details><details id="licenciamento">
  <summary><span class="ord" aria-hidden="true">02</span><span>Licenciamento ambiental</span><span class="fold" aria-hidden="true"></span></summary>
- <div class="answer"><p class="question">Quais obrigações podem afetar a próxima etapa da obra?</p><p>Organizo as licenças e as condicionantes por frente de serviço. Cada item fica ligado a um prazo, um responsável e um documento. O painel distingue a preparação, o protocolo e o aceite do órgão ambiental.</p><p><strong>O que você recebe</strong> Calendário de renovações e entregas, relatórios de acompanhamento, evidências e alertas por responsável. Estudos especializados entram conforme o termo de referência.</p>
+ <div class="answer"><p class="question">Quais obrigações podem afetar a próxima etapa da obra?</p><p>Cruzo os prazos das condicionantes com o cronograma da obra. Assim você vê qual pendência pode impedir o início de um serviço antes de contratar a equipe. O painel distingue a preparação, o protocolo e o aceite do órgão ambiental.</p><p><strong>O que você recebe</strong> Calendário de renovações e entregas, relatórios de acompanhamento, evidências e alertas por responsável. Estudos especializados entram conforme o termo de referência.</p>
  <a class="textlink" href="https://wa.me/5531991988289?text=Ol%C3%A1%2C%20Gustavo%21%20Vim%20pelo%20seu%20site.%20Preciso%20acompanhar%20licen%C3%A7as%20e%20condicionantes%20de%20um%20empreendimento." data-umami-event="engenharia_whatsapp" target="_blank" rel="noopener noreferrer">Conversar sobre licenças <span aria-hidden="true">↗</span></a></div></details><details id="outorgas">
  <summary><span class="ord" aria-hidden="true">03</span><span>Qualidade da água e outorgas</span><span class="fold" aria-hidden="true"></span></summary>
- <div class="answer"><p class="question">Minha captação está dentro dos parâmetros autorizados?</p><p>Desenvolvo estudos para pedidos de outorga de águas superficiais e acompanho vazão, volume, regime de uso e vencimentos. Nos relatórios de qualidade da água, organizo os resultados dos laudos laboratoriais por ponto e campanha.</p><p><strong>O que você recebe</strong> Balanço hídrico, séries de monitoramento, pendências de coleta e documentação de apoio ao pedido. Para poços, verifico antes os requisitos técnicos e as atribuições necessárias.</p>
+ <div class="answer"><p class="question">Minha captação está dentro dos parâmetros autorizados?</p><p>Desenvolvo estudos para pedidos de outorga de águas superficiais e acompanho vazão, volume, regime de uso e vencimentos. Nos relatórios de qualidade da água, comparo os resultados dos laudos laboratoriais por ponto e campanha para mostrar onde uma alteração se repete e merece investigação.</p><p><strong>O que você recebe</strong> Balanço hídrico, séries de monitoramento, pendências de coleta e documentação de apoio ao pedido. Para poços, verifico antes os requisitos técnicos e as atribuições necessárias.</p>
  <a class="textlink" href="https://wa.me/5531991988289?text=Ol%C3%A1%2C%20Gustavo%21%20Vim%20pelo%20seu%20site.%20Quero%20avaliar%20uma%20capta%C3%A7%C3%A3o%20ou%20os%20dados%20de%20qualidade%20da%20%C3%A1gua." data-umami-event="engenharia_whatsapp" target="_blank" rel="noopener noreferrer">Conversar sobre recursos hídricos <span aria-hidden="true">↗</span></a></div></details><details id="saneamento">
  <summary><span class="ord" aria-hidden="true">04</span><span>Saneamento e drenagem urbana</span><span class="fold" aria-hidden="true"></span></summary>
- <div class="answer"><p class="question">Que intervenções a prefeitura deve priorizar no próximo orçamento?</p><p>Apoio a elaboração e a revisão do Plano Municipal de Saneamento Básico (PMSB), com equipe definida pelo escopo. Trabalho com abastecimento de água, esgotamento sanitário, limpeza urbana e resíduos sólidos, drenagem e manejo de águas pluviais.</p><p><strong>O que você recebe</strong> Diagnóstico por território, estudos de bacias, projetos de drenagem, mapas de alagamento, metas, custos e acompanhamento dos investimentos.</p>
+ <div class="answer"><p class="question">Que intervenções a prefeitura deve priorizar no próximo orçamento?</p><p>Apoio a elaboração e a revisão do Plano Municipal de Saneamento Básico (PMSB), com equipe definida pelo escopo. Trabalho com abastecimento de água, esgotamento sanitário, limpeza urbana e resíduos sólidos, drenagem e manejo de águas pluviais.</p><p><strong>O que você recebe</strong> Estudos de bacias, projetos de drenagem e mapas que cruzam alagamentos, população afetada e custo das intervenções para orientar o orçamento municipal. O painel acompanha metas e investimentos.</p>
  <a class="textlink" href="https://wa.me/5531991988289?text=Ol%C3%A1%2C%20Gustavo%21%20Vim%20pelo%20seu%20site.%20Quero%20discutir%20um%20plano%20de%20saneamento%20ou%20projeto%20de%20drenagem%20para%20um%20munic%C3%ADpio." data-umami-event="engenharia_whatsapp" target="_blank" rel="noopener noreferrer">Conversar sobre o município <span aria-hidden="true">↗</span></a></div></details><details id="rural">
  <summary><span class="ord" aria-hidden="true">05</span><span>Imóveis rurais, CAR e CRA</span><span class="fold" aria-hidden="true"></span></summary>
- <div class="answer"><p class="question">Como organizar os documentos e acompanhar cada pendência do imóvel?</p><p>Presto apoio documental ao Cadastro Ambiental Rural (CAR) e à solicitação de Cota de Reserva Ambiental (CRA). A elaboração técnica do CAR cabe a profissional habilitado. A análise do pedido e a emissão da CRA seguem o processo dos órgãos competentes.</p><p><strong>O que você recebe</strong> Pasta por propriedade, controle de recibos, notificações, respostas e próximos prazos. O acompanhamento começa pela etapa atual do processo.</p>
+ <div class="answer"><p class="question">Como organizar os documentos e acompanhar cada pendência do imóvel?</p><p>Presto apoio documental ao Cadastro Ambiental Rural (CAR) e à solicitação de Cota de Reserva Ambiental (CRA). A elaboração técnica do CAR cabe a profissional habilitado. A análise do pedido e a emissão da CRA seguem o processo dos órgãos competentes.</p><p><strong>O que você recebe</strong> Um painel por propriedade que liga cada notificação ao prazo, à resposta e ao recibo. Você consegue identificar onde falta um documento e qual imóvel exige atenção primeiro.</p>
  <a class="textlink" href="https://wa.me/5531991988289?text=Ol%C3%A1%2C%20Gustavo%21%20Vim%20pelo%20seu%20site.%20Preciso%20organizar%20os%20documentos%20de%20um%20im%C3%B3vel%20rural%20para%20CAR%20ou%20CRA." data-umami-event="engenharia_whatsapp" target="_blank" rel="noopener noreferrer">Conversar sobre o imóvel <span aria-hidden="true">↗</span></a></div></details><details id="automacao">
  <summary><span class="ord" aria-hidden="true">06</span><span>Casa inteligente, água e energia</span><span class="fold" aria-hidden="true"></span></summary>
- <div class="answer"><p class="question">Como identificar desperdícios e manter os equipamentos essenciais ligados?</p><p>Analiso os horários de consumo e planejo automações, alertas de possível vazamento e monitoramento de bombas e reservatórios. Simulo a autonomia de sistemas solares híbridos e isolados (off-grid), com liberdade de escolha de fornecedores.</p><p><strong>O que você recebe</strong> Painel de consumo e cenários de autonomia. A comparação pode incluir baterias novas e sistemas de segunda vida de veículos elétricos requalificados para uso estacionário. A geração e a integração elétrica exigem atribuições específicas.</p>
+ <div class="answer"><p class="question">Como identificar desperdícios e manter os equipamentos essenciais ligados?</p><p>Comparo o consumo de água de madrugada com o histórico da casa para investigar possíveis vazamentos. Planejo alertas e automações para bombas e reservatórios. Para sistemas solares híbridos e isolados (off-grid), simulo a autonomia a partir dos aparelhos que você quer manter ligados.</p><p><strong>O que você recebe</strong> Painel de consumo e cenários de autonomia, com liberdade de escolha de fornecedores. A comparação pode incluir baterias novas e sistemas de segunda vida de veículos elétricos requalificados para uso estacionário. A geração e a integração elétrica exigem atribuições específicas.</p>
  <a class="textlink" href="https://wa.me/5531991988289?text=Ol%C3%A1%2C%20Gustavo%21%20Vim%20pelo%20seu%20site.%20Quero%20estudar%20automa%C3%A7%C3%A3o%2C%20consumo%20ou%20energia%20de%20reserva%20para%20a%20minha%20casa." data-umami-event="engenharia_whatsapp" target="_blank" rel="noopener noreferrer">Conversar sobre minha casa <span aria-hidden="true">↗</span></a></div></details></div></div>
 </section>
 <section class="labs" id="paineis">
@@ -113,7 +148,7 @@
  <small>Simulação sem geração solar. A energia útil considera perdas e reserva mínima. Verifique potência, picos de partida e condições reais com o responsável técnico.</small></div></article>
  </div></section>
 <section id="contato" class="paper"><div class="wrap sign">
- <div class="portrait"><img loading="lazy" width="550" height="630" src="/assets/profile/gustavo-hero.webp" alt="Gustavo Santos, engenheiro civil"></div>
+ <div class="portrait"><img loading="lazy" width="550" height="630" src="/assets/profile/gustavo-hero.webp" alt="Gustavo Santos, engenheiro civil e cientista de dados"></div>
  <div class="bio"><p class="kicker">Gustavo Santos &nbsp; / &nbsp; Belo Horizonte, MG</p><h2>Vamos conversar sobre seu projeto?</h2>
  <p>Me diga o município, em que etapa você está e o que precisa decidir. A partir daí, combinamos quais documentos analisar e o que entregar.</p>
  <a class="cta" href="https://wa.me/5531991988289?text=Ol%C3%A1%2C%20Gustavo%21%20Vim%20pelo%20seu%20site.%20Quero%20uma%20proposta%20de%20engenharia.%20O%20munic%C3%ADpio%20%C3%A9%20" data-umami-event="engenharia_whatsapp" target="_blank" rel="noopener noreferrer">Conversar pelo WhatsApp <span aria-hidden="true">↗</span></a>
